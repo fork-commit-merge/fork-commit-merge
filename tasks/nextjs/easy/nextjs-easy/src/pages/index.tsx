@@ -2,7 +2,10 @@
 
 export default function Home() {
   const sampleProducts = [
-    // TODO: Create a sample product list with names and prices
+    { name: "Wireless Noise-Canceling Headphones", price: "$199.99" },
+    { name: "Mechanical Gaming Keyboard RGB", price: "$129.99" },
+    { name: "Ultra-Lightweight Ergonomic Mouse", price: "$59.99" },
+    { name: "4K USB-C Desktop Monitor", price: "$349.99" }
   ];
 
   return (
