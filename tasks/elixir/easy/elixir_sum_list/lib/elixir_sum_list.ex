@@ -1,5 +1,8 @@
 # Elixir - Easy
 
 defmodule ElixirSumList do
-  # TODO: Implement a Basic Elixir Function to Sum a List of Numbers
+  @doc "Returns the sum of a list of numbers. An empty list sums to 0."
+  def sum(numbers) do
+    Enum.sum(numbers)
+  end
 end
