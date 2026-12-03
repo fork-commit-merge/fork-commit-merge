@@ -1,3 +1,7 @@
 # Docker - Easy
 
-# TODO: Create a Dockerfile requested in the task description
+FROM node:22-slim
+WORKDIR /usr/src/app
+COPY index.js .
+CMD ["node", "index.js"]    
+
