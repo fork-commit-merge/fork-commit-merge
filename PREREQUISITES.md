@@ -445,7 +445,7 @@ Install Java Development Kit (JDK):
 
 Before working with Java in VS Code, you must have the Java Development Kit (JDK) installed on your machine.
 
-- Windows/Mac/Linux: Install JDK 25 (the latest LTS release) from [Oracle's official website](https://www.oracle.com/java/technologies/downloads/#java25) or opt for OpenJDK.
+- Windows/Mac/Linux: You can download the JDK from [Oracle's official website](https://www.oracle.com/java/technologies/downloads/#java11) or opt for OpenJDK.
 
 Install Java Extensions for VS Code:
 
