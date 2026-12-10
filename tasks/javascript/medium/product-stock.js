@@ -11,9 +11,3 @@ const products = [
   ];
   // TODO output = [ { name: 'Book', inStock: true }, { name: 'Phone', inStock: true } ];
   // Challenge output = ['Book', 'Phone'];
-
-const inStockProducts = products.filter((product) => product.inStock);
-const inStockProductNames = inStockProducts.map((product) => product.name);
-
-console.log(inStockProducts);
-console.log(inStockProductNames);
