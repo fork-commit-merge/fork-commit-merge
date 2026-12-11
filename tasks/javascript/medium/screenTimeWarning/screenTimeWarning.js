@@ -8,7 +8,9 @@
  */
 
 function startScreenTimeWarning(limitMinutes = 30) {
-
+    return setTimeout(() => {
+        console.log("Time for a short break! Step away from the screen for a moment.");
+    }, limitMinutes * 60 * 1000);
 }
 
 // Example usage
