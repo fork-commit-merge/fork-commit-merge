@@ -1726,3 +1726,4 @@ Massive thanks to all of the these fine individuals who contributed to this proj
 <a href="https://github.com/Neel7738"><img src="https://images.weserv.nl/?url=https://avatars.githubusercontent.com/u/200373239?v=4&h=300&w=300&fit=cover&mask=circle&maxage=7d" width="80px"/></a>
 <a href="https://github.com/N-Garai"><img src="https://images.weserv.nl/?url=https://avatars.githubusercontent.com/u/199040171?v=4&h=300&w=300&fit=cover&mask=circle&maxage=7d" width="80px"/></a>
 <a href="https://github.com/GokouRuri-suki"><img src="https://images.weserv.nl/?url=https://avatars.githubusercontent.com/u/159301967?v=4&h=300&w=300&fit=cover&mask=circle&maxage=7d" width="80px"/></a>
+<a href="https://github.com/CodeLikeJatin"><img src="https://images.weserv.nl/?url=https://avatars.githubusercontent.com/u/190078033?v=4&h=300&w=300&fit=cover&mask=circle&maxage=7d" width="80px"/></a>
