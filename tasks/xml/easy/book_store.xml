@@ -1,3 +1,17 @@
 <!-- XML - Easy -->
 
-<!-- TODO: Create an XML Representation of a Bookstore -->
+<!-- Fictional sample entries for the exercise. -->
+<bookstore>
+  <book>
+    <title>Example Book One</title>
+    <author>Example Author One</author>
+    <year>2024</year>
+    <price>12.50</price>
+  </book>
+  <book>
+    <title>Example Book Two</title>
+    <author>Example Author Two</author>
+    <year>2025</year>
+    <price>18.00</price>
+  </book>
+</bookstore>
