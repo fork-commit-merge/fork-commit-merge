@@ -1,3 +1,15 @@
 // JavaScript - Medium
 
 // Create functionality for a countdown timer that counts down from 10 seconds to zero using JavaScript
+
+const timer = document.getElementById("timer");
+let seconds = 10;
+
+const interval = setInterval(() => {
+    seconds -= 1;
+    timer.textContent = "00:" + String(seconds).padStart(2, "0");
+    if (seconds === 0) {
+        clearInterval(interval);
+        timer.textContent = "Time's up!";
+    }
+}, 1000);
