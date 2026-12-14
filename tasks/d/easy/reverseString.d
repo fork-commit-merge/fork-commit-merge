@@ -3,5 +3,13 @@
 import std.stdio;
 
 void main() {
-    // TODO: Implement program to reverse a string
+    string original = "Hello, World!";
+    string reversed = "";
+
+    foreach_reverse (character; original) {
+        reversed ~= character;
+    }
+
+    writeln("Original String: ", original);
+    writeln("Reversed String: ", reversed);
 }
