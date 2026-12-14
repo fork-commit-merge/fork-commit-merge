@@ -4,4 +4,9 @@
 use strict;
 use warnings;
 
-# TODO: Write a Perl script that accepts a string and prints it in reversed order
+print "Enter a string: ";
+my $input = <STDIN>;
+if (defined $input) {
+    chomp $input;
+    print scalar reverse($input), "\n";
+}
