@@ -1,13 +1,4 @@
 # YAML - Easy
 
-application:
-  name: Example App
-  version: "1.0.0"
-  host: localhost
-  port: 8080
-
-database:
-  name: example_db
-  username: example_user
-  password: "YOUR_DATABASE_PASSWORD"
+# TODO: Create a Basic YAML Configuration File
 
