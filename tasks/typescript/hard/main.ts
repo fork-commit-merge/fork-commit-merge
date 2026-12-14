@@ -10,24 +10,12 @@ interface Product {
 let products: Product[] = [];
 
 async function fetchData() {
-    const response = await fetch("https://dummyjson.com/products");
-    if (!response.ok) {
-        throw new Error(`Unable to fetch products: ${response.status}`);
-    }
-    const data: { products: Product[] } = await response.json();
-    products = data.products;
+    // TODO: Implement the fetch function
     displayProducts(products);
 }
 
 function displayProducts(products: Product[]) {
-    const body = document.getElementById("productBody") as HTMLTableSectionElement;
-    body.replaceChildren();
-    for (const product of products) {
-        const row = body.insertRow();
-        row.insertCell().textContent = product.title;
-        row.insertCell().textContent = String(product.price);
-        row.insertCell().textContent = String(product.rating);
-    }
+    // TODO: Implement the display function
 }
 
 function applyFilters() {
@@ -45,11 +33,7 @@ function applyFilters() {
     );
 
     const filteredProducts = products.filter(
-        (product) =>
-            (Number.isNaN(minPrice) || product.price >= minPrice) &&
-            (Number.isNaN(maxPrice) || product.price <= maxPrice) &&
-            (Number.isNaN(minRating) || product.rating >= minRating) &&
-            (Number.isNaN(maxRating) || product.rating <= maxRating)
+        // TODO: Implement the filter function
     );
 
     displayProducts(filteredProducts);
