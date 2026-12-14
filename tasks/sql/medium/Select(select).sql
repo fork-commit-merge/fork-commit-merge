@@ -3,11 +3,6 @@
 -- Which country has a population that is more than Canada but less than Poland? Show the name and the population.
 -- Use SELECT within SELECT.
 
-SELECT Name, Population
-FROM World
-WHERE Population > (SELECT Population FROM World WHERE Name = 'Canada')
-  AND Population < (SELECT Population FROM World WHERE Name = 'Poland');
-
 
 -- sample table :
 
