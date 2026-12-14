@@ -1,3 +1,16 @@
 # TOML - Easy
 
-# TODO: Create the TOML configuration file requested in the issue
+[application]
+name = "MyApp"
+version = "1.0.0"
+debug = false
+
+[database]
+host = "localhost"
+port = 5432
+user = "user"
+password = "password" # Exercise placeholder, not a real credential.
+
+[logging]
+path = "/path/to/log/file.log"
+level = "info"
