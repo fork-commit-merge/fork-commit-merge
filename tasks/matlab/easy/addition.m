@@ -1,3 +1,6 @@
-% MATLAB - Easy
+a = 10;
+b = 20;
 
-% TODO: Create a MATLAB script that adds two numbers together and prints the result
+result = a + b;
+
+fprintf('Result: %d\n', result);
