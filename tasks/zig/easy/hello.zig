@@ -3,5 +3,5 @@
 const std = @import("std");
 
 pub fn main() void {
-   std.debug.print("Hello, world!\n", .{});
+    // TODO: Implement the code for printing the string "Hello, world!"
 }
