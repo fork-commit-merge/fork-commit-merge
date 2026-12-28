@@ -1,8 +1,9 @@
-# Create a list of the first 10 natural numbers.
-numbers = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+# Python - Easy
 
-# Print the list.
-print(numbers)
+# TODO: Create a Simple Python Program that:
+# lists the first 10 natural numbers,
+# prints that list to the console and,
+# prints the sum of the numbers of that list
 
-# Print the sum of all numbers in the list.
-print(sum(numbers))
+def function(numbers):
+    pass
