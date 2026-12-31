@@ -1,8 +1,32 @@
 [
   {
-    "JSON": "Easy issue"
+    "id": 1,
+    "name": "Alice Johnson",
+    "email": "alice@example.com",
+    "role": "developer"
   },
   {
-    "TODO": "Remove these and implement JSON data file with the requirements in the Issue documentation"
+    "id": 2,
+    "name": "Bob Smith",
+    "email": "bob@example.com",
+    "role": "designer"
+  },
+  {
+    "id": 3,
+    "name": "Charlie Brown",
+    "email": "charlie@example.com",
+    "role": "manager"
+  },
+  {
+    "id": 4,
+    "name": "Diana Prince",
+    "email": "diana@example.com",
+    "role": "developer"
+  },
+  {
+    "id": 5,
+    "name": "Eve Wilson",
+    "email": "eve@example.com",
+    "role": "tester"
   }
 ]
