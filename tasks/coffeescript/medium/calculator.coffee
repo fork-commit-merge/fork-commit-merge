@@ -1,6 +1,26 @@
 # CoffeeScript - Medium
 
-# TODO: Create functions for addition, subtraction, multiplication, and division. Each function should take two arguments and return the result.
+validateInput = (a, b) ->
+  if typeof a isnt 'number' or typeof b isnt 'number' or isNaN(a) or isNaN(b)
+    throw new Error('Both inputs must be numbers.')
+
+add = (a, b) ->
+  validateInput(a, b)
+  a + b
+
+subtract = (a, b) ->
+  validateInput(a, b)
+  a - b
+
+multiply = (a, b) ->
+  validateInput(a, b)
+  a * b
+
+divide = (a, b) ->
+  validateInput(a, b)
+  if b is 0
+    throw new Error('Cannot divide by zero.')
+  a / b
 
 #! Don't modify or remove the tests below!
 try
