@@ -10,40 +10,12 @@ interface Product {
 let products: Product[] = [];
 
 async function fetchData() {
-    try {
-        const response = await fetch("https://dummyjson.com/products");
-        const data = await response.json();
-        products = data.products;
-    } catch (error) {
-        console.error("Failed to fetch products:", error);
-        products = [];
-    }
+    // TODO: Implement the fetch function
     displayProducts(products);
 }
 
 function displayProducts(products: Product[]) {
-    const productBody = document.getElementById(
-        "productBody"
-    ) as HTMLTableSectionElement;
-    productBody.innerHTML = "";
-
-    products.forEach((product) => {
-        const row = document.createElement("tr");
-
-        const titleCell = document.createElement("td");
-        titleCell.textContent = product.title;
-        row.appendChild(titleCell);
-
-        const priceCell = document.createElement("td");
-        priceCell.textContent = `$${product.price.toFixed(2)}`;
-        row.appendChild(priceCell);
-
-        const ratingCell = document.createElement("td");
-        ratingCell.textContent = product.rating.toString();
-        row.appendChild(ratingCell);
-
-        productBody.appendChild(row);
-    });
+    // TODO: Implement the display function
 }
 
 function applyFilters() {
@@ -61,11 +33,7 @@ function applyFilters() {
     );
 
     const filteredProducts = products.filter(
-        (product) =>
-            (isNaN(minPrice) || product.price >= minPrice) &&
-            (isNaN(maxPrice) || product.price <= maxPrice) &&
-            (isNaN(minRating) || product.rating >= minRating) &&
-            (isNaN(maxRating) || product.rating <= maxRating)
+        // TODO: Implement the filter function
     );
 
     displayProducts(filteredProducts);
