@@ -1,3 +1,13 @@
 -- Haskell - Medium
 
--- TODO: Implement a Haskell program that calculates the Fibonacci sequence up to a given number
+fibonacci :: Integer -> [Integer]
+fibonacci limit = takeWhile (<= limit) fibs
+  where
+    fibs = 0 : 1 : zipWith (+) fibs (tail fibs)
+
+main :: IO ()
+main = do
+  putStrLn "Enter the limit for Fibonacci numbers:"
+  limit <- readLn
+  putStrLn "Fibonacci numbers:"
+  print (fibonacci limit)
