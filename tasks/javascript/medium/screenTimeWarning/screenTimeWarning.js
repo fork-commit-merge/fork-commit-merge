@@ -8,7 +8,13 @@
  */
 
 function startScreenTimeWarning(limitMinutes = 30) {
+  const limitMs = limitMinutes * 60 * 1000;
 
+  setTimeout(() => {
+    console.log(
+      `You have been on this page for ${limitMinutes} minutes. Time to take a short break!`
+    );
+  }, limitMs);
 }
 
 // Example usage
