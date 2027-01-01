@@ -36,11 +36,24 @@ class Library {
   }
 
   searchBooks(query) {
-    // TODO: Implement search functionality
+    const search = String(query).toLowerCase();
+    return this.books.filter(
+      (book) =>
+        book.title.toLowerCase().includes(search) ||
+        book.author.toLowerCase().includes(search) ||
+        String(book.id) === search
+    );
   }
 
   filterBooks(criteria) {
-    // TODO: Implement filter functionality
+    return this.books.filter((book) =>
+      Object.entries(criteria).every(([key, value]) => {
+        if (typeof book[key] === "string") {
+          return book[key].toLowerCase().includes(String(value).toLowerCase());
+        }
+        return book[key] === value;
+      })
+    );
   }
 }
 
