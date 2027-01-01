@@ -9,4 +9,46 @@
 $primary-color: #0b0049;
 $secondary-color: #412eee;
 
-// TODO: Add classes for the navbar
+body {
+    font-family: Arial, sans-serif;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    background-color: $primary-color;
+
+    .logo {
+        color: #fff;
+        font-size: 1.5rem;
+        font-weight: bold;
+    }
+
+    .nav-links {
+        display: flex;
+        gap: 1.5rem;
+        list-style: none;
+
+        a {
+            color: #fff;
+            text-decoration: none;
+
+            &:hover {
+                color: $secondary-color;
+            }
+        }
+    }
+
+    @media (max-width: 768px) {
+        flex-direction: column;
+        gap: 1rem;
+
+        .nav-links {
+            flex-direction: column;
+            align-items: center;
+            gap: 0.75rem;
+        }
+    }
+}
