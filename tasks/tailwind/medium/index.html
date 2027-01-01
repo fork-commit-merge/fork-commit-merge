@@ -8,7 +8,43 @@
     <title>Fork, Commit, Merge - Tailwind CSS - Medium</title>
     <link href="../output.css" rel="stylesheet" />
 </head>
-<body>
+<body class="bg-gray-100 min-h-screen py-12 px-4">
     <!-- Create a responsive pricing table using Tailwind CSS -->
+    <div class="max-w-5xl mx-auto">
+        <h1 class="text-3xl font-bold text-center">Pricing Plans</h1>
+        <p class="mt-2 text-center text-gray-600">Choose the plan that fits you best.</p>
+        <div class="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+            <div class="bg-white rounded-xl shadow-md p-8 text-center hover:shadow-lg transition">
+                <h2 class="text-xl font-semibold">Basic</h2>
+                <p class="mt-4 text-4xl font-bold">$9<span class="text-base font-normal text-gray-500">/month</span></p>
+                <ul class="mt-6 space-y-2">
+                    <li class="text-gray-600">1 project</li>
+                    <li class="text-gray-600">5 GB storage</li>
+                    <li class="text-gray-600">Email support</li>
+                </ul>
+                <button class="mt-8 w-full px-4 py-2 rounded-lg font-medium bg-gray-100 text-indigo-600 hover:bg-gray-200">Choose Basic</button>
+            </div>
+            <div class="bg-white rounded-xl shadow-md p-8 text-center hover:shadow-lg transition ring-2 ring-indigo-500">
+                <h2 class="text-xl font-semibold">Standard</h2>
+                <p class="mt-4 text-4xl font-bold">$19<span class="text-base font-normal text-gray-500">/month</span></p>
+                <ul class="mt-6 space-y-2">
+                    <li class="text-gray-600">10 projects</li>
+                    <li class="text-gray-600">50 GB storage</li>
+                    <li class="text-gray-600">Priority support</li>
+                </ul>
+                <button class="mt-8 w-full px-4 py-2 rounded-lg font-medium bg-indigo-500 text-white hover:bg-indigo-600">Choose Standard</button>
+            </div>
+            <div class="bg-white rounded-xl shadow-md p-8 text-center hover:shadow-lg transition">
+                <h2 class="text-xl font-semibold">Premium</h2>
+                <p class="mt-4 text-4xl font-bold">$39<span class="text-base font-normal text-gray-500">/month</span></p>
+                <ul class="mt-6 space-y-2">
+                    <li class="text-gray-600">Unlimited projects</li>
+                    <li class="text-gray-600">500 GB storage</li>
+                    <li class="text-gray-600">24/7 support</li>
+                </ul>
+                <button class="mt-8 w-full px-4 py-2 rounded-lg font-medium bg-gray-100 text-indigo-600 hover:bg-gray-200">Choose Premium</button>
+            </div>
+        </div>
+    </div>
 </body>
 </html>
