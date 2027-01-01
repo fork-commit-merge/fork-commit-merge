@@ -1,8 +1,15 @@
-# Docker - Medium
+# Build stage
+FROM node:20-alpine AS build
+WORKDIR /app
+COPY package*.json ./
+RUN npm ci
+COPY . .
+RUN npm run build
 
-# TODO: Create a multi-stage Dockerfile for a web application
-# Requirements:
-# 1. Build stage: Use Node.js to build the application
-# 2. Production stage: Use nginx to serve the built application
-# 3. Optimize the image size
-# 4. Set proper environment variables
+# Production stage
+FROM nginx:alpine
+ENV NODE_ENV=production
+COPY nginx.conf /etc/nginx/conf.d/default.conf
+COPY --from=build /app/dist /usr/share/nginx/html
+EXPOSE 80
+CMD ["nginx", "-g", "daemon off;"]
