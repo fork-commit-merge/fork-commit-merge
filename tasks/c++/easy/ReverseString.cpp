@@ -2,10 +2,23 @@
 #include <string>
 
 std::string reverseString(const std::string &str) {
-    // TODO: Implement the reverseString function
+   int left = 0;
+    int right = str.length()-1;
+    while(left< right) {
+        swap(str[left], str[right]);
+        left++;
+        right--;
+    }
+
+    return str;
 }
 
 int main() {
-    // TODO: Implement the main method
+    string str;
+    cout << "Enter a string: ";
+    cin>> str;
+    cout << reverseString(str) << endl;
+
+    return 0;
 }
 
