@@ -4,5 +4,13 @@ void main() {
   // print('Mean: $mean');  // Expected output: Mean: 15.0
 }
 
-// TODO: Implement a function called 'calculateMean' that takes a list of integers as input and returns the mean as a double.
+// Returns the mean of a list of integers as a double.
+// Sums the values with a loop instead of using built-in Dart helpers.
+double calculateMean(List<int> numbers) {
+  int sum = 0;
+  for (final number in numbers) {
+    sum += number;
+  }
+  return sum / numbers.length;
+}
 
